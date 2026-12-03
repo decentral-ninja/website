@@ -34,3 +34,14 @@ export const jsonParseMapUrlReviver = (key, value) => {
   }
   return value
 }
+
+let _isSafariMacIos
+// detect safari, since safari can not send cryptoKey and ReadableStream to webWorker nor back... so we deactivate webWorker for all safari
+export const isSafariMacIos = () => {
+  if (_isSafariMacIos) return _isSafariMacIos
+  const userAgent = navigator.userAgent
+  const isSafari = /Safari/.test(userAgent) && !/Chrome|Chromium|Edg|OPR|Firefox/.test(userAgent)
+  const isMac = /Macintosh/.test(userAgent)
+  const isIOS = /iPhone|iPad|iPod/.test(userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1) // iPadOS
+  return (_isSafariMacIos = isSafari || isMac || isIOS)
+}
