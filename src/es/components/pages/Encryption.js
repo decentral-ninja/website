@@ -49,6 +49,7 @@ export default class Encryption extends Index {
                 <h1>End-to-end encryption</h1>
                 <p><a href="?page=/" route target="_self"><a-logo title="return to home" namespace="logo-default-" favicon no-animation></a-logo></a></p>
                 <h3>エンドツーエンド暗号化</h3>
+                <p>DCN uses per default ECDH/P-384 encryption for asynchronous keys (used for sending synchronous keys to users) and AES-GCM/256 for synchronous keys (used to encrypt your messages). Files are encrypted according to <a href="https://github.com/webtorrent/wormhole-crypto" target=_blank>wormhole-crypto</a>.</p>
                 <hr>
                 <h3>async key pair</h3>
                 <wct-picture defaultSource="${this.importMetaUrl}../../event-driven-web-components-prototypes/src/controllers/Crypto.drawio.svg" alt="browser architecture"></wct-picture>
