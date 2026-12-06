@@ -278,7 +278,7 @@ export default class Index extends Mutation() {
                 }
                 <hr class=plain>
                 <p><a href="https://dcn-web.peerweb.site/ipfs/QmdYMwJv9FNfobvTXWCwpurkpKWAKfQGF6YLN6uvwDfSFQ" target=_blank>DCN hosted @ alternative ipfs origin</a></p>
-                <h4>Empower your conversations, empower your privacy.</h4>
+                <h4>Empower your conversations, empower your privacy. Written without artificial intelligence [AI-FREE-coded-Software].</h4>
                 <hr>
                 <h2>SUPPORT DEVELOPMENT</h2>
                 <p>Independent, handcrafted, free and open source software. Help the development of future features as well as support the hosting of DCN...</p>
