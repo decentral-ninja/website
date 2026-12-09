@@ -1,5 +1,6 @@
 // @ts-check
-import Index from './Index.js'
+import { Index } from './Index.js'
+import { Shadow } from '../../event-driven-web-components-prototypes/src/Shadow.js'
 
 /* global Environment */
 
@@ -10,12 +11,20 @@ import Index from './Index.js'
 * @class How
 * @type {CustomElementConstructor}
 */
-export default class How extends Index {
+export default class How extends Index(Shadow()) {
   constructor (...args) {
     super(...args)
 
     this.removeAttribute('noise')
     this.transitionDuration = 0
+  }
+
+  connectedCallback () {
+    this.hidden = true
+    const showPromises = []
+    if (this.shouldRenderCSS()) showPromises.push(this.renderCSS())
+    if (this.shouldRenderHTML()) showPromises.push(this.renderHTML())
+    Promise.all(showPromises).then(() => (this.hidden = false))
   }
 
   /**

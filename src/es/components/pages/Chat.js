@@ -1,5 +1,6 @@
 // @ts-check
-import Index from './Index.js'
+import { Index } from './Index.js'
+import { Shadow } from '../../event-driven-web-components-prototypes/src/Shadow.js'
 
 /* global Environment */
 
@@ -10,7 +11,7 @@ import Index from './Index.js'
 * @class Chat
 * @type {CustomElementConstructor}
 */
-export default class Chat extends Index {
+export default class Chat extends Index(Shadow()) {
   constructor (options = {}, ...args) {
     super({
       importMetaUrl: import.meta.url,

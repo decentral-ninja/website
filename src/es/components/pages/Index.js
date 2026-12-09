@@ -10,9 +10,9 @@ import { Mutation } from '../../event-driven-web-components-prototypes/src/Mutat
 *
 * @export
 * @class Index
-* @type {CustomElementConstructor}
+* @type {CustomElementConstructor|*}
 */
-export default class Index extends Mutation() {
+export const Index = (ChosenHTMLElement = Mutation()) => class Index extends ChosenHTMLElement {
   constructor (options = {}, ...args) {
     super({
       importMetaUrl: import.meta.url,
@@ -297,7 +297,7 @@ export default class Index extends Mutation() {
                   <li><a href="?page=/encryption" route target="_self">end-to-end encryption</a></li>
                   <li><a href="?page=/privacy" route target="_self">privacy</a></li>
                   <li><a href="https://github.com/decentral-ninja/website" target=_blank>developers</a></li>
-                  <li><a href="https://weedshaker.github.io/MatterDom/src/index.html?room=MatterDOMie&websocket-url=wss%3A%2F%2Fheroku.decentral.ninja%2F%3Fkeep-alive%3D0" target=_blank>DCN as a platform to sync a MatterJS physics engine</a></li>
+                  <li><a href="https://weedshaker.github.io/event-driven-web-components-matter-js/src/?room=Testo&webrtc-url=wss%3A%2F%2Fwebrtc-trystero.ninja%2F" target=_blank>DCN as a platform to sync a MatterJS physics engine</a></li>
                 </ul>
                 <hr class=plain>
                 <p>Use DCN <a href="?page=/chat&${this.providerQuery}" route target="_self"><a-icon-chat></a-icon-chat> to chat</a> anonymously, end-to-end encrypted and without any tracking nor data collection. Open source to ensure your safety during your journey thorough the internet, <a href="https://github.com/decentral-ninja" target="_blank">all code is</a>.</p>
@@ -364,3 +364,5 @@ export default class Index extends Mutation() {
     return this.root.querySelector('o-body')?.root.querySelector('#buttons')?.root.querySelector('#install-button')
   }
 }
+
+export default Index()
