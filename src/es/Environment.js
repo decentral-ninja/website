@@ -11,7 +11,7 @@ self.Environment = {
   isTestingEnv: location.hostname === 'localhost',
   language: currentScriptUrl.searchParams.get('language') || document.documentElement.getAttribute('lang') || navigator.language || 'en',
   stage: currentScriptUrl.searchParams.get('stage') || document.documentElement.getAttribute('stage') || '',
-  version: `version=${currentScriptUrl.searchParams.get('version') || document.documentElement.getAttribute('version') || '2.5.10'}`, // https://semver.org/
+  version: `version=${currentScriptUrl.searchParams.get('version') || document.documentElement.getAttribute('version') || '2.5.11'}`, // https://semver.org/
   roomNamePrefix: 'chat-',
   updateNotificationsAfter: 7000,
   updateProviderPerformanceAfter: 120000,
@@ -45,10 +45,10 @@ self.Environment = {
   }],
   providerQuery: `websocket-url=wss%3A%2F%2Fheroku.decentral.ninja%2F%3Fkeep-alive%3D${keepAlive || 86400000}%2Cwss%3A%2F%2Fwebsocket.peerweb.site%2F%3Fkeep-alive%3D${keepAlive || 86400000}%2Cwss%3A%2F%2Fwebsocket-two.peerweb.site%2F%3Fkeep-alive%3D${keepAlive || 86400000}&webrtc-url=wss%3A%2F%2Fwebrtc-two.peerweb.site%2Cwss%3A%2F%2Fwebrtc.peerweb.site${(location.pathname.includes('/ipfs/') || location.pathname.includes('.ipfs.')) ? '%2Cwss%3A%2F%2Fwebrtc-trystero.ninja' : ''}`, // preset provider query to connect to certain providers when user opens a new room. format analog src/es/components/pages/Index.js:L24
   trackers: [
-    'wss://tracker.peerweb.site',
-    'wss://tracker.openwebtorrent.com:443/announce',
-    'wss://tracker.webtorrent.dev'
-  ],
+    'tracker.peerweb.site',
+    'tracker.openwebtorrent.com:443/announce',
+    'tracker.webtorrent.dev'
+  ], // must be written without protocol, see src/es/event-driven-web-components-yjs/src/es/dependencies/y-webrtc-trystero.js:3770
   jitsis: [
     'https://meet.mgrs.dev',
     'https://meet.hostpoint.ch'
