@@ -192,6 +192,8 @@ https://tabler.io/icons
 - [x] paste files into main input field - open dialog
 - [x] new key uploaded, sort dialog keys
 - [x] upload dialog share not checked if no webrtc, websocket connection string
+- [ ] save requested keyEpoch to room localStorage to check before accepting the key at Chat.js digest
+- [ ] give key a new prop which says "accept key request", if that is false, delete all key requests on that key automatically at Chat.js
 - [ ] tom kenyon
 - [ ] download/upload room crdt (clean EventDrivenYjs.js/takeSnapshot+takeSnapshotEventListener(Y.encodeStateAsUpdate)+init(Y.applyUpdate) function and make/use a higher order storage controller)
 - [ ] dark mode, use https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/mix-blend-mode - difference (src/img/mix-blend-mode-difference.gif)
