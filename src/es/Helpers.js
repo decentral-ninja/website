@@ -45,3 +45,12 @@ export const isSafariMacIos = () => {
   const isIOS = /iPhone|iPad|iPod/.test(userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1) // iPadOS
   return (_isSafariMacIos = isSafari || isMac || isIOS)
 }
+
+// epoch fields (epoch, awarenessEpoch, localEpoch) are JSON strings from peers: a broken one gives 0 instead of throwing
+export const parseEpoch = value => {
+  try {
+    return JSON.parse(value).epoch || 0
+  } catch (error) {
+    return 0
+  }
+}
