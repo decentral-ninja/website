@@ -111,27 +111,18 @@ export default class IconCombinations extends Shadow() {
    * @return {Promise<void>}
    */
   fetchTemplate () {
-    const replaces = this.buttonTagName === 'a'
-      ? [{
-          pattern: '([^-]{1})button',
-          flags: 'g',
-          replacement: '$1a'
-        }]
-      : []
     switch (this.getAttribute('namespace')) {
       case 'icon-combinations-double-keys-':
         return this.fetchCSS([{
           // @ts-ignore
           path: `${this.importMetaUrl}./double-keys-/double-keys-.css`,
-          namespace: false,
-          replaces
+          namespace: false
         }], false)
       case 'icon-combinations-add-key-':
         return this.fetchCSS([{
           // @ts-ignore
           path: `${this.importMetaUrl}./add-key-/add-key-.css`,
-          namespace: false,
-          replaces
+          namespace: false
         }], false)
       default:
         return Promise.resolve()
