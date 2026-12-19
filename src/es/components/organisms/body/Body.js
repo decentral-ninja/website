@@ -99,7 +99,7 @@ export default class Body extends Shadow() {
     this.globalEventTarget.addEventListener('main-scroll', this.mainScrollEventListener)
     this.globalEventTarget.addEventListener('get-main-scroll-el', this.getMainScrollElEventListener)
     if (this.aScroll) {
-      this.main.addEventListener('scroll', this.scrollEventListener)
+      this.main.addEventListener('scroll', this.scrollEventListener, {passive: true})
       this.globalEventTarget.addEventListener('scroll-icon-show-event', this.scrollIconShowEventListener)
       this.setAttribute('is-scrolled-bottom', '')
       this.aScroll.addEventListener('click', this.aScrollClickEventListener)
