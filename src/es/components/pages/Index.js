@@ -277,7 +277,7 @@ export const Index = (ChosenHTMLElement = Mutation()) => class Index extends Cho
                   `
                 }
                 <hr class=plain>
-                <p><a href="https://dcn-web.peerweb.site/ipfs/QmdYMwJv9FNfobvTXWCwpurkpKWAKfQGF6YLN6uvwDfSFQ" target=_blank>DCN hosted @ alternative ipfs origin</a></p>
+                <p><a href="https://dcn-web.peerweb.site/ipfs/QmNXD9vXvQh4ca2v56c7bBuxkWJuxrtERPZ4DmwNyaxCtg" target=_blank>DCN hosted @ alternative ipfs origin</a></p>
                 <h4>Empower your conversations, empower your privacy.</h4>
                 <hr>
                 <h2>SUPPORT DEVELOPMENT</h2>
