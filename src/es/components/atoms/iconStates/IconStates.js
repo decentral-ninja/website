@@ -24,6 +24,8 @@ export default class IconStates extends Shadow() {
     if (this.shouldRenderHTML()) showPromises.push(this.renderHTML())
     Promise.all(showPromises).then(() => {
       this.attributeChangedCallback()
+      // a counter set before the render found no span yet
+      if (this.hasAttribute('counter')) this.attributeChangedCallback('counter')
       this.hidden = false
     })
   }

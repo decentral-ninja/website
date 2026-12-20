@@ -10,8 +10,7 @@ import { Shadow } from '../../../event-driven-web-components-prototypes/src/Shad
  * @class Scroll
  * @type {CustomElementConstructor}
  * @attribute {
- *  {string} src used for the image source
- *  {string} href used for the link reference
+ *  none
  * }
  */
 export default class Scroll extends Shadow() {

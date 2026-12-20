@@ -8,8 +8,7 @@ import { Hover } from '../../../event-driven-web-components-prototypes/src/Hover
  * @class IconChat
  * @type {CustomElementConstructor}
  * @attribute {
- *  {string} src used for the image source
- *  {string} href used for the link reference
+ *  {string} [size] css height of the icon (default auto)
  * }
  */
 export default class IconChat extends Hover() {

@@ -11,8 +11,12 @@ import { WebWorker } from '../../../event-driven-web-components-prototypes/src/W
  * @class Logo
  * @type {CustomElementConstructor}
  * @attribute {
- *  {string} src used for the image source
- *  {string} href used for the link reference
+ *  {string} [url] logo svg, relative to base-url (default ../../../../img/logo.svg)
+ *  {string} [icon-url] icon svg (favicon state), relative to base-url (default ../../../../img/logoIcon.svg)
+ *  {string} [base-url] base for url / icon-url (default: this file's url)
+ *  {string} [href] opens this link on click (target: target attribute), else dispatches the click event
+ *  {boolean} [favicon] shows the icon instead of the logo
+ *  {boolean} [no-animation] no animation
  * }
  */
 export default class Logo extends Shadow(WebWorker()) {
@@ -44,7 +48,7 @@ export default class Logo extends Shadow(WebWorker()) {
     }
     this.animationiterationListener = (event, dispatch = true) => {
       // workaround for nice css transition between the two logos
-      if (this.hasAttribute('favicon')) {
+      if (this.hasAttribute('favicon') || this.hasAttribute('no-animation')) {
         this.removeAttribute('animation')
       } else {
         this.setAttribute('animation', 'true')
@@ -308,7 +312,7 @@ export default class Logo extends Shadow(WebWorker()) {
     this.html = '<div class="custom-loader"><div></div></div>' // placeholder for keeping the size
     return this.fetchHTML([
       `${this.getAttribute('base-url') || this.importMetaUrl}${this.getAttribute('url') || '../../../../img/logo.svg'}`,
-      `${this.getAttribute('base-url') || this.importMetaUrl}${this.getAttribute('url') || '../../../../img/logoIcon.svg'}`
+      `${this.getAttribute('base-url') || this.importMetaUrl}${this.getAttribute('icon-url') || '../../../../img/logoIcon.svg'}`
     ], false).then(async svgs => {
       const replaces = [
         // fix svg exported from inkscape
