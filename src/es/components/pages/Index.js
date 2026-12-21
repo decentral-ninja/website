@@ -296,7 +296,7 @@ export const Index = (ChosenHTMLElement = Mutation()) => class Index extends Cho
                   <li><a href="?page=/decentralization" route target="_self">decentralization and hosting</a></li>
                   <li><a href="?page=/encryption" route target="_self">end-to-end encryption</a></li>
                   <li><a href="?page=/privacy" route target="_self">privacy</a></li>
-                  <li><a href="https://github.com/decentral-ninja/website" target=_blank>developers</a></li>
+                  <li><a href="https://github.com/decentral-ninja" target=_blank>developers - agent skills</a></li>
                   <li><a href="https://weedshaker.github.io/event-driven-web-components-matter-js/src/?room=Testo&webrtc-url=wss%3A%2F%2Fwebrtc-trystero.ninja%2F" target=_blank>DCN as a platform to sync a MatterJS physics engine</a></li>
                 </ul>
                 <hr class=plain>
