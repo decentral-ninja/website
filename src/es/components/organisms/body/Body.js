@@ -286,7 +286,7 @@ export default class Body extends Shadow() {
 
   isScrolledBottom () {
     // 5px tolerance
-    return Math.ceil(this.main.scrollHeight - this.main.scrollTop - 250) <= this.main.clientHeight
+    return Math.ceil(this.main.scrollHeight - this.main.scrollTop - 150) <= this.main.clientHeight
   }
 
   get aScroll () {
