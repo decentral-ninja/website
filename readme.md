@@ -192,9 +192,7 @@ https://tabler.io/icons
 - [x] paste files into main input field - open dialog
 - [x] new key uploaded, sort dialog keys
 - [x] upload dialog share not checked if no webrtc, websocket connection string
-- btc [ ]
 - [ ] answer key dialog with choice send, cancel, delete request(s) and overview user and user keys
-- [ ] skill workflow by key permission. eg. follow link/open new tab with dcn room. workflow skill steps get triggered by events of skill end. 
 - [ ] iframe component as file type html (execute script has a load button the user has to click => set allow-scripts)
 - [ ] tom kenyon
 - [ ] download/upload room crdt (clean EventDrivenYjs.js/takeSnapshot+takeSnapshotEventListener(Y.encodeStateAsUpdate)+init(Y.applyUpdate) function and make/use a higher order storage controller)
