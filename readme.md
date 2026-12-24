@@ -194,6 +194,7 @@ https://tabler.io/icons
 - [x] upload dialog share not checked if no webrtc, websocket connection string
 - [ ] answer key dialog with choice send, cancel, delete request(s) and overview user and user keys
 - [ ] iframe component as file type html (execute script has a load button the user has to click => set allow-scripts)
+  - [ ] message channel to promise for iframe and tabs
 - [ ] tom kenyon
 - [ ] download/upload room crdt (clean EventDrivenYjs.js/takeSnapshot+takeSnapshotEventListener(Y.encodeStateAsUpdate)+init(Y.applyUpdate) function and make/use a higher order storage controller)
 - [ ] dark mode, use https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/mix-blend-mode - difference (src/img/mix-blend-mode-difference.gif)
