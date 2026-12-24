@@ -287,7 +287,7 @@ export const Index = (ChosenHTMLElement = Mutation()) => class Index extends Cho
                   <img class=buyMeACoffeeImg src="https://img.buymeacoffee.com/button-api/?text=Buy me a coffee&emoji=&slug=weedshaker&button_colour=5F7FFF&font_colour=ffffff&font_family=Cookie&outline_colour=000000&coffee_colour=FFDD00" alt="buy me a coffee" />
                 </a>
                 <a href="bitcoin:bc1q2v90knunyr7rfpla9rcmka0nd2c4dk5za8dqcs?message=dcn">bc1q2v90knunyr7rfpla9rcmka0nd2c4dk5za8dqcs</a>
-                <p>Supporters are going to get exclusive access to regular poles, deciding the <a href="https://github.com/decentral-ninja/website#todo" target=_blank>next features</a>, etc.<br>Do you need translations into other languages, better media handling, further key sharing options or more message features...?</p>
+                <p>Supporters are going to get exclusive access to regular polls, deciding the <a href="https://github.com/decentral-ninja/website#todo" target=_blank>next features</a>, etc.<br>Do you need translations into other languages, better media handling, further key sharing options or more message features...?</p>
                 <p>Support it, then name it!</p>
                 <hr>
                 <h2>INFORMATION</h2>
