@@ -39,3 +39,5 @@ self.addEventListener('beforeinstallprompt', event => {
     }))
   })
 }, {once: true})
+// live reload for `npm run serve`: live-server's injected inline script is blocked by the CSP (no 'unsafe-inline'), localhost only
+if (self.Environment?.isTestingEnv) new WebSocket(`ws://${location.host}/ws`).addEventListener('message', event => (event.data === 'reload' || event.data === 'refreshcss') && location.reload())
