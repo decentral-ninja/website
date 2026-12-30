@@ -20,7 +20,7 @@ class ServiceWorker extends IpfsServiceWorker(NotificationServiceWorker()) {
     super()
 
     this.name = 'ServiceWorker'
-    this.version = 'v296'
+    this.version = 'v297'
     this.decentralNinjaOrigin = 'https://decentral.ninja'
     if (location.hostname === 'localhost' || location.origin === this.decentralNinjaOrigin) {
       this.decentralNinjaRequestsAvailable = false
@@ -37,6 +37,7 @@ class ServiceWorker extends IpfsServiceWorker(NotificationServiceWorker()) {
       './docs/connection-graph.svg',
       './docs/how.png',
       './index.html',
+      './index.js',
       './manifest.json',
       './sitemap.xml',
       './src/css/variables.css',
