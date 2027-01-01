@@ -20,7 +20,7 @@ class ServiceWorker extends IpfsServiceWorker(NotificationServiceWorker()) {
     super()
 
     this.name = 'ServiceWorker'
-    this.version = 'v307'
+    this.version = 'v308'
     this.decentralNinjaOrigin = 'https://decentral.ninja'
     if (location.hostname === 'localhost' || location.origin === this.decentralNinjaOrigin) {
       this.decentralNinjaRequestsAvailable = false
@@ -261,6 +261,8 @@ class ServiceWorker extends IpfsServiceWorker(NotificationServiceWorker()) {
       event.waitUntil(caches.keys().then(keyList => Promise.all(keyList.map(key => key !== this.version ? caches.delete(key) : undefined))))
       event.waitUntil(self.clients.claim())
     })
+    // Shift+F5 bypasses the worker: the page stays uncontrolled until it asks (no activate, the worker is already active)
+    self.addEventListener('message', event => { if (event.data === 'claim') event.waitUntil(self.clients.claim()) })
   }
 
   // intercepts fetches, asks cache for fast response and still fetches and caches afterwards
